@@ -67,6 +67,15 @@ $ jinjanate nginx.j2 nginx.xml > nginx.conf
   references in element names with the corresponding namespaces from
   `xmlns` attributes in the top-level element in the document.
 <!-- fancy-readme end -->
+## Release notes
+
+To prepare a release, manually run the **Prepare release** GitHub Actions workflow
+with the new version number. It updates the changelog on `main`, commits the
+changes, pushes the commit and version tag, and creates a draft GitHub release
+containing the release notes. Publish the draft when it is ready.
+
+To print a release's changelog section, run
+`workflow-support/extract_changelog.pl 26.3.0` from the repository.
 
 ## Chat
 
