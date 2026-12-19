@@ -140,6 +140,7 @@ default.python-sources = [
 lint.dependencies = [
   "mypy",
   "pyproject-fmt",
+  "pytest",          # needed for type-checking tests
   "ruff>=0.2.0",
   "types-xmltodict",
 ]
