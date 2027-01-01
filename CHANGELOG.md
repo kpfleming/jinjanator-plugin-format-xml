@@ -28,6 +28,13 @@ See https://github.com/kpfleming/jinjanator-plugin-format-xml/blob/main/.github/
 
 <!-- towncrier release notes start -->
 
+## [26.2.1](https://github.com/kpfleming/jinjanator-plugin-format-xml/tree/26.2.1) - 2027-01-01
+
+### Fixes
+
+- Ensure that suffix and option-name parsing is done consistently.
+  [#50](https://github.com/kpfleming/jinjanator-plugin-format-xml/issues/50)
+
 ## [26.2.0](https://github.com/kpfleming/jinjanator-plugin-format-xml/tree/26.2.0) - 2026-10-13
 
 ### Additions
