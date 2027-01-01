@@ -11,8 +11,8 @@ from jinjanator_plugins import (
 
 class XMLFormat:
     name = "xml"
-    suffixes: Iterable[str] | None = ".xml"
-    option_names: Iterable[str] | None = "process-namespaces"
+    suffixes: Iterable[str] | None = (".xml",)
+    option_names: Iterable[str] | None = ("process-namespaces",)
 
     def __init__(self, options: Iterable[str] | None) -> None:
         self.process_namespaces = False
